@@ -1,0 +1,23 @@
+******************************************************READ ME*************************************************************
+
+Este projeto realiza uma análise exploratória de dados (EDA) sobre filmes, utilizando Python em um Jupyter Notebook.O objetivo é explorar variáveis como faturamento, diretores, avaliações do IMDb e identificar padrões nos dados.
+
+1.Para rodar o projeto você precisa instalar:
+Python 3.13.7
+pip
+Visual Studio Code
+Jupyter Notebook (extensão dentro do vscode)
+
+2.Instalação
+Clone este reportório ou baixe o arquivo:
+git clone https://github.com/usuario/repositorio-filmes.git
+cd repositorio-filmes
+
+Instale as bibliotecas usadas no projeto: 
+pip install pandas matplotlib seaborn numpy
+
+3.Como executar
+Abra o vscode e baixe a extensão do Jupyter notebook 
+
+Na interface abra o selecione o arquivo filmesnote.ipynb
+
